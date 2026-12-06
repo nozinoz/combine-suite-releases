@@ -54,14 +54,12 @@
 
 ### Crate — Library, Prep & Mashup Manager
 ![Combine Crate Mashup](docs/assets/crate-mashup.png)
-- **Organise:** Organizes your collection in a dedicated `CrateLibrary` 
+- **Organise:** Organizes your collection in a dedicated `CrateLibrary`. This is where you go to find, curate, fix, and 'sort' your music.
 - **Gig planning & export packs:** Build gig sets, verify missing files, and export self-contained packs.
 - **Floating track editor & Mashup timeline:** Edit beat grids, cue points, loops, and tags, or sketch multi-lane mashups.
-Crate is where your gold is..   
-   - this is where you go to find, curate, fix, and 'sort' your music.
-   - you can plan gigs and the playlists.
-   - you can import anything, edit the file convert it and make it ready for export.
-   - you can export to anywhere to 'Decks', pioneer, serato, traktor on this PC, on a USB or directly to another 'synced' computer.
+- **Import and Export** youre content or your library anyway you want it. 
+   - you can import anything, edit the file, convert it and make it ready for export.
+   - you can export to anywhere either locally to 'Decks', pioneers record box or USB, serato, traktor. You can dump it to to a folder on this PC, on a USB or directly to another 'synced' computer running the Combine suit ( this needs the 'Combine Link' app ) 
   
 
 ### Combine Package Manager (`v0.3.1`)
