@@ -34,6 +34,7 @@
 | **Crate** | Standalone library, prep, gig-planning, export, and Mashup manager. Organizes your collection without ever modifying your original audio files. | `v0.4.1` |
 | **Combine Console** | FOH soundbooth & telemetry companion: live 4–8 deck meters, `LUFS` loudness, 60s overload history, flight dumps, 24-bit WAV + `.cue` recording, TCP broadcast offload, and OSC/Art-Net lighting. | `v0.3.0` |
 | **Combine Package Manager** | Unified installer, Ed25519 manifest signing CLI, updater, and launcher for every app in the Combine Suite. | `v0.3.1` |
+| **Combine Link** | System-tray connectivity app covering audio streams, MIDI, telemetry/clock, LAN library/gig sync, and **Combine Assist**. *(planned)* | — |
 
 ---
 
@@ -64,6 +65,12 @@
 
 ### Combine Package Manager (`v0.3.1`)
 ![Combine Package Manager](docs/assets/pkg-mgr.png)
+
+### Combine Link *(planned)* — System-Tray Connectivity App
+- **System-tray connectivity:** Lightweight system-tray app that keeps devices discoverable and connected even when **DECKS** or **Crate** is closed.
+- **Audio, MIDI & telemetry/clock:** Carries live audio streams, MIDI, and telemetry/clock across connected devices.
+- **LAN library & gig sync:** Discovers paired Combine devices on the local network to push whole libraries, playlists, DJ crates, and gigs with interactive receiver confirmation.
+- **Combine Assist:** Built into **Combine Link** as an integrated element alongside LAN library/gig sync, audio streams, MIDI, and telemetry/clock.
 
 ---
 
