@@ -18,22 +18,9 @@
 
 ---
 
-## How the Suite Fits Together
-
-```mermaid
-flowchart LR
-    PM["Combine Package Manager (v0.3.1)\nInstall · Update · Launch · Verify"] --> CR["Crate (v0.4.1)\nRead-Only Library · Prep · Gigs · Mashup"]
-    PM --> DK["DECKS (v2.0.0)\n4-Deck Stage Performance · ASIO · Stems"]
-    PM --> CC["Combine Console (v0.3.0)\nFOH Soundbooth · Telemetry · Recording · Lighting"]
-    CR -- "Read-only SQLite" --> DK
-    DK -- "Named Pipe + PCM Tap" --> CC
-```
-
----
-
 ## Quick Start (Windows 10 / 11 64-bit)
 
-1. **Download** **Combine Package Manager** from [GitHub Releases](https://github.com/nozinoz/combine-suite-releases/releases/tag/package-manager-v0.3.1).
+1. **Download** **Combine Package Manager** from [GitHub Releases](https://github.com/nozinoz/combine-suite-releases/releases/tag/package-manager-v0.3.4).
 2. **Install** **DECKS**, **Crate**, and/or **Combine Console** from the Package Manager dashboard (all downloads are verified with SHA-256).
 3. **Launch** any app directly from Package Manager — updates are handled in-app.
 
@@ -65,22 +52,29 @@ flowchart LR
 - **FOH Recording & Broadcast:** Consumes live PCM frames from `\\.\pipe\combine-pcm-tap` for 24-bit WAV + `.cue` recording and out-of-process TCP broadcast offload.
 - **Lighting & Show Sync:** Non-RT **OSC** and **Art-Net DMX** output synced to master BPM and beat/bar events.
 
-### Crate (`v0.4.1`) — Library, Prep & Mashup Manager
+### Crate — Library, Prep & Mashup Manager
 ![Combine Crate Mashup](docs/assets/crate-mashup.png)
-- **Strictly read-only:** Organizes your collection in a dedicated `CrateLibrary` without ever modifying, moving, or deleting your original audio files.
+- **Organise:** Organizes your collection in a dedicated `CrateLibrary` 
 - **Gig planning & export packs:** Build gig sets, verify missing files, and export self-contained packs.
 - **Floating track editor & Mashup timeline:** Edit beat grids, cue points, loops, and tags, or sketch multi-lane mashups.
+Crate is where your gold is..   
+   - this is where you go to find, curate, fix, and 'sort' your music.
+   - you can plan gigs and the playlists.
+   - you can import anything, edit the file convert it and make it ready for export.
+   - you can export to anywhere to 'Decks', pioneer, serato, traktor on this PC, on a USB or directly to another 'synced' computer.
+  
 
 ### Combine Package Manager (`v0.3.1`)
 ![Combine Package Manager](docs/assets/pkg-mgr.png)
 
 ---
 
-## Safety & Philosophy
+## Philosophy
 
-- **Your music files are strictly read-only:** Neither **DECKS** nor **Crate** ever moves, renames, retags, or deletes your original audio files.
+- **Freedom:** Your music files are yours: do with them what you will, this suite unlocks features from everywhere under one suite
 - **Lean & native:** Written in Rust with native GPU rendering and lock-free real-time audio — no Electron bloat, no cloud lock-in.
 - **One suite, independent apps:** Use **DECKS**, **Crate**, or **Combine Console** standalone or together.
+- **simplicity:** install, uninstall, update and access the suite of apps from one location
 
 ---
 
@@ -96,6 +90,6 @@ Build workspace crates with standard Cargo:
 ```powershell
 cargo test -p combine-api -p combine-engine -p combine-console -p combine-package-manager
 ```
-See [AGENTS.md](AGENTS.md) for Mini-PC build-slot and workspace safety rules.
+See [AGENTS.md](AGENTS.md) for build-slot and workspace safety rules.
 
 </details>
